@@ -53,9 +53,9 @@ public class UserServiceImpl implements UserService {
     @Override
     public void deleteUser(Long id) {
 
-        User userToDelete = getUserById(id);
-        if (userToDelete != null) {
-            userDao.deleteUser(id);
+        User user = userDao.getUserById(id);
+        if (user != null) {
+            userDao.deleteUser(user);
         }
     }
 }

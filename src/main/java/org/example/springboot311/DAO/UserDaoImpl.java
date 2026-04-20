@@ -39,9 +39,8 @@ public class UserDaoImpl implements UserDao {
     }
 
     @Override
-    public void deleteUser(long id) {
-User user = entityManager.find(User.class,id);
-entityManager.remove(user);
+    public void deleteUser(User user) {
+        entityManager.remove(user);
     }
 }
 
